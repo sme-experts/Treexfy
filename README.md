@@ -2,7 +2,7 @@
 
 **TREEXFY** is a PropTech platform concept by **Priya Novatech Private Limited** (`CIN: U68100UP2026PTC254921`) focused on structured, digital fractional participation in commercial real estate across India, starting with a **₹1,000 / 1 sq. ft.** product ambition.
 
-🌐 **Live Demo:** [https://comfy-starship-7003eb.netlify.app/](https://comfy-starship-7003eb.netlify.app/)
+🌐 **Live Demo:** [Open Treexfy](https://sme-experts.github.io/Treexfy/)
 
 ## Features
 - **3D Campus Walkthrough:** Interactive architectural preview with camera orbit controls.
