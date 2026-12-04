@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sme-experts.github.io/Treexfy/sitemap.xml

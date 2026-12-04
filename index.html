@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TREEXFY | Democratizing Real Estate Ownership — Priya Novatech Pvt. Ltd.</title>
+  <meta name="description" content="Co-own curated, high-yield commercial and growth real estate assets across India starting at ₹1,000 through structured legal vehicles." />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="./sitemap.xml" />
   <link rel="icon" type="image/png" href="./treexfy-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,7 +28,10 @@
 
         <nav class="nav-links" aria-label="Primary Navigation">
           <a href="#home" data-section="home" class="nav-link active">Home</a>
-          <a href="#film-3d" data-section="film-3d" class="nav-link pill-3d">▶ 3D Real-View</a>
+          <a href="#film-3d" data-section="film-3d" class="nav-link pill-3d">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            3D Real-View
+          </a>
           <a href="#calculator" data-section="calculator" class="nav-link">Calculator</a>
           <a href="#how-it-works" data-section="how-it-works" class="nav-link">How It Works</a>
           <a href="#legal" data-section="legal" class="nav-link">Legal</a>
@@ -34,9 +39,11 @@
           <a href="#investor-deck" data-section="investor-deck" class="nav-link">Investor Deck</a>
         </nav>
 
-        <div style="display:flex;align-items:center;gap:0.5rem;">
-          <a href="#early-access" class="btn-gold" style="display:inline-flex;">Join Early Access →</a>
-          <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+        <div class="nav-actions">
+          <a href="#early-access" class="btn-gold">Join Early Access →</a>
+          <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -46,7 +53,7 @@
       <a href="#film-3d" class="nav-link pill-3d">▶ 3D Real-View Film</a>
       <a href="#calculator" class="nav-link">Yield Calculator</a>
       <a href="#how-it-works" class="nav-link">How It Works</a>
-      <a href="#legal" class="nav-link">Legal & Security</a>
+      <a href="#legal" class="nav-link">Legal &amp; Security</a>
       <a href="#early-access" class="nav-link">Pilot Opportunities</a>
       <a href="#investor-deck" class="nav-link">Investor Blueprint</a>
     </div>
@@ -57,7 +64,7 @@
     <section id="home" class="hero-section">
       <div class="container">
         <div class="hero-grid">
-          <div>
+          <div class="reveal-up">
             <span class="pill-badge">
               <span class="pulse-dot"></span>
               Built for India's Next 100M Real Estate Investors
@@ -72,7 +79,7 @@
             </p>
             <div class="hero-ctas">
               <a href="#calculator" class="btn-emerald">Calculate Your Returns →</a>
-              <a href="#film-3d" class="btn-gold" style="background:#fffbeb;border:1px solid rgba(245,158,11,0.45);box-shadow:none;">▶ Watch 3D Real-View</a>
+              <a href="#film-3d" class="btn-gold-soft">▶ Watch 3D Real-View</a>
               <a href="#investor-deck" class="btn-outline">Investor Blueprint</a>
             </div>
             <p class="hero-footnote">
@@ -80,7 +87,7 @@
             </p>
           </div>
 
-          <div class="hero-visual-frame">
+          <div class="hero-visual-frame reveal-up" style="--delay: 100ms;">
             <div class="hero-visual-inner">
               <img src="./hero-commercial-tower.jpg" alt="Modern commercial real estate complex surrounded by lush greenery" />
               <div class="hero-visual-overlay"></div>
@@ -90,59 +97,106 @@
               </div>
               <div class="hero-visual-caption">
                 <div>
-                  <span style="display:inline-block;padding:0.2rem 0.55rem;border-radius:999px;background:rgba(245,158,11,0.22);border:1px solid rgba(251,191,36,0.45);font-size:0.65rem;font-weight:700;color:#fde68a;margin-bottom:0.35rem;">PROPTECH • FRACTIONAL CONCEPT</span>
+                  <span class="caption-chip">PROPTECH • FRACTIONAL CONCEPT</span>
                   <h2>Institutional-Grade Commercial Access</h2>
                   <p>Pre-leased commercial units • Independent title diligence • Escrow controls</p>
                 </div>
-                <a href="#film-3d" class="btn-gold" style="padding:0.5rem 0.9rem;font-size:0.75rem;border-radius:999px;">▶ 3D Walkthrough</a>
+                <a href="#film-3d" class="btn-gold btn-pill-sm">▶ 3D Walkthrough</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 4 KPI Cards -->
+        <!-- 4 KPI Cards (Interactive Premium Cards) -->
         <div class="metrics-grid">
-          <div class="metric-card">
-            <div class="metric-head">
-              <div class="metric-icon">₹</div>
-              <span class="metric-badge">Target Model</span>
+          <article class="interactive-card metric-card reveal-up" style="--delay: 0ms;" tabindex="0" data-modal-title="₹1,000 Target Entry Model" data-modal-tag="01 / ACCESSIBILITY" data-modal-desc="Designed to eliminate the ₹50 Lakh+ commercial entry barrier by structuring fractional participation starting at ₹1,000 per 1 sq. ft. equivalent unit, subject to final legal & regulatory structuring.">
+            <div class="icard-top">
+              <div class="icard-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4 4 0 0 0 0-8"/></svg>
+              </div>
+              <span class="status-badge status-live"><span class="status-dot"></span>TARGET MODEL</span>
             </div>
+            <div class="icard-eyebrow">01 / ACCESSIBILITY</div>
             <div class="metric-value tabular-nums">₹1,000</div>
-            <div class="metric-label">Target Entry</div>
-            <div class="metric-sub">1 sq. ft. product ambition</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-head">
-              <div class="metric-icon">↗</div>
-              <span class="metric-badge">Target Model</span>
+            <div class="icard-subtitle">Target Entry — 1 Sq. Ft. Ambition</div>
+            <p class="icard-desc">Micro-participation concept engineered for retail savers across India.</p>
+            <ul class="icard-checklist">
+              <li><span class="chk">✓</span>1 sq. ft. equivalent unit concept</li>
+              <li><span class="chk">✓</span>No ₹50L+ minimum capital lock-in</li>
+            </ul>
+            <div class="icard-footer">
+              <span class="icard-meta">Retail First</span>
+              <span class="icard-action">Simulate entry ↗</span>
             </div>
+          </article>
+
+          <article class="interactive-card metric-card reveal-up" style="--delay: 80ms;" tabindex="0" data-modal-title="8% – 11% Illustrative Rental Yield" data-modal-tag="02 / CASH FLOW" data-modal-desc="Pre-leased commercial properties in high-growth UP corridors target 8%–11% annualized rental yield before taxes and SPV management fees. Actual payouts depend on tenant occupancy and lease terms.">
+            <div class="icard-top">
+              <div class="icard-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              </div>
+              <span class="status-badge status-amber"><span class="status-dot"></span>ILLUSTRATIVE TARGET</span>
+            </div>
+            <div class="icard-eyebrow">02 / RECURRING YIELD</div>
             <div class="metric-value tabular-nums">8% – 11%</div>
-            <div class="metric-label">Rental Yield (Illustrative)</div>
-            <div class="metric-sub">Management target p.a.</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-head">
-              <div class="metric-icon" style="color:#d97706;">★</div>
-              <span class="metric-badge">Target Model</span>
+            <div class="icard-subtitle">Rental Yield (Management Target)</div>
+            <p class="icard-desc">Periodic rental distribution model backed by pre-leased commercial assets.</p>
+            <ul class="icard-checklist">
+              <li><span class="chk">✓</span>Commercial lease-backed cash flows</li>
+              <li><span class="chk">✓</span>Transparent digital payout tracking</li>
+            </ul>
+            <div class="icard-footer">
+              <span class="icard-meta">Pre-tax target p.a.</span>
+              <span class="icard-action">Open yield model ↗</span>
             </div>
+          </article>
+
+          <article class="interactive-card metric-card reveal-up" style="--delay: 160ms;" tabindex="0" data-modal-title="12% – 18% Capital Appreciation Target" data-modal-tag="03 / LONG-TERM GROWTH" data-modal-desc="Long-term capital appreciation targets 12%–18% p.a. across emerging commercial and logistics hubs in Uttar Pradesh, subject to macroeconomic and real estate market cycles.">
+            <div class="icard-top">
+              <div class="icard-icon-box icon-gold">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <span class="status-badge status-amber"><span class="status-dot"></span>MARKET LINKED</span>
+            </div>
+            <div class="icard-eyebrow">03 / CAPITAL GROWTH</div>
             <div class="metric-value tabular-nums">12% – 18%</div>
-            <div class="metric-label">Capital Growth (Illustrative)</div>
-            <div class="metric-sub">Subject to market cycles</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-head">
-              <div class="metric-icon">✓</div>
-              <span class="metric-badge">Target Model</span>
+            <div class="icard-subtitle">Capital Appreciation (Illustrative)</div>
+            <p class="icard-desc">Positioned along high-infrastructure commercial growth corridors.</p>
+            <ul class="icard-checklist">
+              <li><span class="chk">✓</span>Infrastructure-led corridor selection</li>
+              <li><span class="chk">✓</span>Independent periodic asset valuation</li>
+            </ul>
+            <div class="icard-footer">
+              <span class="icard-meta">Subject to cycles</span>
+              <span class="icard-action">View trajectory ↗</span>
             </div>
+          </article>
+
+          <article class="interactive-card metric-card reveal-up" style="--delay: 240ms;" tabindex="0" data-modal-title="100% Digital Diligence & Escrow Controls" data-modal-tag="04 / GOVERNANCE" data-modal-desc="Every asset undergoes a 30-year title chain check, encumbrance audit, RERA/land-use review, and ring-fenced banking & escrow controls before onboarding.">
+            <div class="icard-top">
+              <div class="icard-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <span class="status-badge status-live"><span class="status-dot"></span>VERIFIED DILIGENCE</span>
+            </div>
+            <div class="icard-eyebrow">04 / SECURITY &amp; TRUST</div>
             <div class="metric-value tabular-nums">100%</div>
-            <div class="metric-label">Digital Security</div>
-            <div class="metric-sub">Escrow & verified diligence</div>
-          </div>
+            <div class="icard-subtitle">Digital Security &amp; Escrow Controls</div>
+            <p class="icard-desc">End-to-end KYC, SPV data room access, and regulated custody flows.</p>
+            <ul class="icard-checklist">
+              <li><span class="chk">✓</span>30-year independent title audit</li>
+              <li><span class="chk">✓</span>Ring-fenced escrow reconciliation</li>
+            </ul>
+            <div class="icard-footer">
+              <span class="icard-meta">SPV Architecture</span>
+              <span class="icard-action">Inspect governance ↗</span>
+            </div>
+          </article>
         </div>
 
         <!-- Traditional vs Treexfy Comparison -->
         <div class="comparison-block">
-          <div class="section-center-head">
+          <div class="section-center-head reveal-up">
             <div class="section-eyebrow">Market Gap vs Solution</div>
             <h2 class="section-heading">Why Traditional Real Estate Locks Out 98% of Indians?</h2>
             <p class="section-lead">
@@ -151,43 +205,43 @@
           </div>
 
           <div class="vs-grid">
-            <div class="vs-card legacy">
-              <div style="display:flex;justify-content:space-between;align-items:center;">
+            <article class="interactive-card vs-card legacy reveal-up" style="--delay: 0ms;">
+              <div class="vs-card-header">
                 <div>
-                  <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;color:#e11d48;">Legacy Model</div>
-                  <h3 style="font-size:1.25rem;font-weight:800;">Traditional Property</h3>
+                  <div class="vs-tag-legacy">Legacy Model</div>
+                  <h3>Traditional Property</h3>
                 </div>
-                <span style="background:#fff1f2;color:#be123c;padding:0.25rem 0.65rem;border-radius:999px;font-size:0.72rem;font-weight:700;">High Friction</span>
+                <span class="status-badge status-rose"><span class="status-dot"></span>HIGH FRICTION</span>
               </div>
-              <img src="./pilot-kanpur-lucknow.jpg" alt="Traditional high-ticket commercial property" class="vs-card-img" style="filter:grayscale(20%);" />
+              <img src="./pilot-kanpur-lucknow.jpg" alt="Traditional high-ticket commercial property" class="vs-card-img" />
               <ul class="vs-list">
-                <li><span style="color:#f43f5e;font-weight:900;">✕</span><span>High entry ticket (₹50 Lakh – ₹5 Crore+)</span></li>
-                <li><span style="color:#f43f5e;font-weight:900;">✕</span><span>Months or years to liquidate and exit</span></li>
-                <li><span style="color:#f43f5e;font-weight:900;">✕</span><span>Complex title checks, tax, registration & tenant ops</span></li>
-                <li><span style="color:#f43f5e;font-weight:900;">✕</span><span>Information asymmetry across yield and legal risks</span></li>
+                <li><span class="cross-mark">✕</span><span>High entry ticket (₹50 Lakh – ₹5 Crore+)</span></li>
+                <li><span class="cross-mark">✕</span><span>Months or years to liquidate and exit</span></li>
+                <li><span class="cross-mark">✕</span><span>Complex title checks, tax, registration &amp; tenant ops</span></li>
+                <li><span class="cross-mark">✕</span><span>Information asymmetry across yield and legal risks</span></li>
               </ul>
-            </div>
+            </article>
 
             <div class="vs-badge-wrap">
               <div class="vs-circle">VS</div>
             </div>
 
-            <div class="vs-card treexfy">
-              <div style="display:flex;justify-content:space-between;align-items:center;">
+            <article class="interactive-card vs-card treexfy reveal-up" style="--delay: 120ms;">
+              <div class="vs-card-header">
                 <div>
-                  <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;color:#fbbf24;">Proposed PropTech</div>
-                  <h3 style="font-size:1.25rem;font-weight:800;">The Treexfy Way</h3>
+                  <div class="vs-tag-treexfy">Proposed PropTech</div>
+                  <h3>The Treexfy Way</h3>
                 </div>
-                <span style="background:rgba(16,185,129,0.22);border:1px solid rgba(52,211,153,0.4);color:#a7f3d0;padding:0.25rem 0.65rem;border-radius:999px;font-size:0.72rem;font-weight:700;">Accessible & Digital</span>
+                <span class="status-badge status-emerald-dark"><span class="status-dot"></span>ACCESSIBLE &amp; DIGITAL</span>
               </div>
               <img src="./hero-commercial-tower.jpg" alt="The Treexfy Way commercial towers" class="vs-card-img" />
               <ul class="vs-list">
-                <li><span style="color:#fbbf24;font-weight:900;">✓</span><span>Micro-participation concept starting from ₹1,000</span></li>
-                <li><span style="color:#fbbf24;font-weight:900;">✓</span><span>Curated & independently screened commercial assets</span></li>
-                <li><span style="color:#fbbf24;font-weight:900;">✓</span><span>End-to-end digital KYC, data room & reporting</span></li>
-                <li><span style="color:#fbbf24;font-weight:900;">✓</span><span>Asset-specific SPV & regulated escrow evaluation</span></li>
+                <li><span class="check-gold">✓</span><span>Micro-participation concept starting from ₹1,000</span></li>
+                <li><span class="check-gold">✓</span><span>Curated &amp; independently screened commercial assets</span></li>
+                <li><span class="check-gold">✓</span><span>End-to-end digital KYC, data room &amp; reporting</span></li>
+                <li><span class="check-gold">✓</span><span>Asset-specific SPV &amp; regulated escrow evaluation</span></li>
               </ul>
-            </div>
+            </article>
           </div>
         </div>
       </div>
@@ -196,29 +250,21 @@
     <!-- 2. 3D REAL-VIEW ARCHITECTURAL FILM -->
     <section id="film-3d" class="section-3d">
       <div class="container">
-        <div class="header-3d">
+        <div class="header-3d reveal-up">
           <div>
-            <span style="display:inline-block;padding:0.3rem 0.8rem;border-radius:999px;background:rgba(245,158,11,0.14);border:1px solid rgba(251,191,36,0.35);font-size:0.72rem;font-weight:800;color:#fcd34d;letter-spacing:0.06em;text-transform:uppercase;">
-              3D Real-View Architectural Walkthrough Video
-            </span>
-            <h2 style="margin-top:0.65rem;font-size:clamp(1.75rem,3vw,2.4rem);font-weight:800;">
-              Explore the Commercial Campus in Real-Time 3D
-            </h2>
-            <p style="margin-top:0.4rem;color:rgba(209,250,229,0.82);max-width:42rem;font-size:0.95rem;">
-              A realistic golden-hour architectural fly-through of glass commercial towers, landscaped courtyards, and structured floorplates — drag to orbit or export a `.webm` video.
+            <span class="badge-3d">3D Real-View Architectural Walkthrough Video</span>
+            <h2 class="heading-3d">Explore the Commercial Campus in Real-Time 3D</h2>
+            <p class="lead-3d">
+              A realistic golden-hour architectural fly-through of glass commercial towers, landscaped courtyards, and structured floorplates — drag to orbit or export a <code>.webm</code> video.
             </p>
           </div>
-          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
-            <button id="video-reset-btn" type="button" class="btn-outline" style="background:rgba(6,40,29,0.8);border-color:#10533c;color:#d1fae5;padding:0.6rem 0.9rem;font-size:0.78rem;">
-              ↺ Reset View
-            </button>
-            <button id="video-export-btn" type="button" class="btn-gold" style="padding:0.6rem 1rem;font-size:0.78rem;">
-              ⬇ Export 3D Video (.webm)
-            </button>
+          <div class="actions-3d">
+            <button id="video-reset-btn" type="button" class="btn-outline btn-dark-outline">↺ Reset View</button>
+            <button id="video-export-btn" type="button" class="btn-gold btn-sm">⬇ Export 3D Video (.webm)</button>
           </div>
         </div>
 
-        <div class="stage-frame">
+        <div class="stage-frame reveal-up">
           <div class="stage-viewport">
             <div id="webgl-stage"></div>
             <div class="hud-top">
@@ -227,14 +273,12 @@
             </div>
             <div class="hud-bottom">
               <div>
-                <h3 id="hud-headline" style="font-size:1.15rem;font-weight:800;color:#fff;">Curated Commercial Real Estate Campus</h3>
-                <p id="hud-caption" style="font-size:0.82rem;color:rgba(209,250,229,0.85);margin-top:0.15rem;">
-                  A golden-hour aerial fly-through of modern pre-leased glass towers and landscaped plazas.
-                </p>
+                <h3 id="hud-headline">Curated Commercial Real Estate Campus</h3>
+                <p id="hud-caption">A golden-hour aerial fly-through of modern pre-leased glass towers and landscaped plazas.</p>
               </div>
               <div class="hud-metric-box">
-                <div style="font-size:0.62rem;text-transform:uppercase;color:#fcd34d;font-weight:700;">Property Highlight</div>
-                <div id="hud-metric" style="font-size:0.88rem;font-weight:800;color:#fff;">Phase 1: UP Corridor</div>
+                <div class="hud-metric-lbl">Property Highlight</div>
+                <div id="hud-metric" class="hud-metric-val">Phase 1: UP Corridor</div>
               </div>
             </div>
           </div>
@@ -242,9 +286,9 @@
           <div class="player-controls">
             <div class="scrubber-row">
               <button id="video-play-btn" type="button" class="play-btn" aria-label="Play or Pause">❚❚</button>
-              <span id="video-time-label" class="tabular-nums" style="font-size:0.78rem;font-family:monospace;color:#a7f3d0;width:36px;">0:00</span>
-              <input id="video-scrubber" type="range" min="0" max="27.9" step="0.1" value="0" class="slider-input" style="flex:1;background:#0b3b2b;" />
-              <span class="tabular-nums" style="font-size:0.78rem;font-family:monospace;color:rgba(167,243,208,0.7);width:36px;text-align:right;">0:28</span>
+              <span id="video-time-label" class="tabular-nums time-lbl">0:00</span>
+              <input id="video-scrubber" type="range" min="0" max="27.9" step="0.1" value="0" class="slider-input slider-dark" />
+              <span class="tabular-nums time-lbl text-right">0:28</span>
             </div>
 
             <div class="chapter-grid">
@@ -257,12 +301,12 @@
                 <div class="c-sub">1 Sq. Ft. Concept — ₹1,000</div>
               </button>
               <button type="button" data-start="14" class="chapter-btn">
-                <div class="c-title">03 Retail & Atrium</div>
+                <div class="c-title">03 Retail &amp; Atrium</div>
                 <div class="c-sub">Pre-Leased Commercial Bays</div>
               </button>
               <button type="button" data-start="21" class="chapter-btn">
                 <div class="c-title">04 Campus Horizon</div>
-                <div class="c-sub">Diligence & Governance</div>
+                <div class="c-sub">Diligence &amp; Governance</div>
               </button>
             </div>
           </div>
@@ -273,46 +317,34 @@
     <!-- 3. INTERACTIVE YIELD CALCULATOR -->
     <section id="calculator" class="section-padded">
       <div class="container">
-        <div class="emerald-banner">
+        <div class="emerald-banner reveal-up">
           <div>
-            <span style="display:inline-block;padding:0.25rem 0.7rem;border-radius:999px;background:rgba(245,158,11,0.2);border:1px solid rgba(251,191,36,0.4);font-size:0.7rem;font-weight:800;color:#fcd34d;text-transform:uppercase;">
-              Interactive Yield & Growth Simulator
-            </span>
-            <h2 style="margin-top:0.55rem;font-size:clamp(1.6rem,3vw,2.25rem);font-weight:800;">
-              Simulate Your Fractional Real Estate Portfolio
-            </h2>
-            <p style="margin-top:0.35rem;color:rgba(209,250,229,0.85);font-size:0.9rem;">
-              Plan. Invest. Grow. Toggle between base management targets and conservative downside stress-tests.
-            </p>
+            <span class="banner-pill-amber">Interactive Yield &amp; Growth Simulator</span>
+            <h2 class="banner-title">Simulate Your Fractional Real Estate Portfolio</h2>
+            <p class="banner-sub">Plan. Invest. Grow. Toggle between base management targets and conservative downside stress-tests.</p>
           </div>
 
-          <div style="display:inline-flex;background:rgba(4,31,22,0.8);border:1px solid rgba(16,185,129,0.35);padding:0.3rem;border-radius:0.85rem;gap:0.25rem;">
-            <button id="mode-base" type="button" style="border:none;border-radius:0.6rem;padding:0.5rem 0.9rem;font-size:0.75rem;font-weight:800;background:#f59e0b;color:#041f16;cursor:pointer;">
-              Illustrative Base Case
-            </button>
-            <button id="mode-downside" type="button" style="border:none;border-radius:0.6rem;padding:0.5rem 0.9rem;font-size:0.75rem;font-weight:800;background:transparent;color:#d1fae5;cursor:pointer;">
-              Downside Stress Case
-            </button>
+          <div class="mode-switch">
+            <button id="mode-base" type="button" class="mode-btn active">Illustrative Base Case</button>
+            <button id="mode-downside" type="button" class="mode-btn">Downside Stress Case</button>
           </div>
         </div>
 
-        <div class="card-shell">
+        <div class="card-shell reveal-up">
           <div class="calc-grid">
-            <div class="panel-box" style="background:#ffffff;">
-              <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f1f5f9;padding-bottom:0.85rem;margin-bottom:1.15rem;">
-                <h3 style="font-size:1.2rem;font-weight:800;color:var(--emerald-950);">Your Inputs</h3>
-                <span id="calc-preset-badge" style="background:var(--emerald-50);color:var(--emerald-800);padding:0.25rem 0.65rem;border-radius:999px;font-size:0.72rem;font-weight:700;">Phase 1 Pilot</span>
+            <div class="panel-box panel-white">
+              <div class="panel-head">
+                <h3>Your Inputs</h3>
+                <span id="calc-preset-badge" class="badge-soft-emerald">Phase 1 Pilot</span>
               </div>
 
-              <div style="margin-bottom:1.25rem;">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.45rem;">
-                  <label for="calc-investment" style="font-size:0.86rem;font-weight:700;color:var(--slate-700);">Initial Investment</label>
-                  <span id="calc-investment-val" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.45rem;font-weight:800;color:var(--emerald-950);">₹50,000</span>
+              <div class="field-group">
+                <div class="field-row">
+                  <label for="calc-investment">Initial Investment</label>
+                  <span id="calc-investment-val" class="tabular-nums val-big">₹50,000</span>
                 </div>
                 <input id="calc-investment" type="range" min="1000" max="500000" step="1000" value="50000" class="slider-input" />
-                <div style="display:flex;justify-content:space-between;font-size:0.72rem;color:var(--slate-500);margin-top:0.35rem;">
-                  <span>₹1,000</span><span>₹5,00,000</span>
-                </div>
+                <div class="range-ends"><span>₹1,000</span><span>₹5,00,000</span></div>
                 <div class="chip-row">
                   <button type="button" data-amt="1000" class="ticket-chip">₹1,000</button>
                   <button type="button" data-amt="25000" class="ticket-chip">₹25,000</button>
@@ -321,85 +353,83 @@
                 </div>
               </div>
 
-              <div style="margin-bottom:1.25rem;">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.45rem;">
-                  <label for="calc-years" style="font-size:0.86rem;font-weight:700;color:var(--slate-700);">Holding Period</label>
-                  <span id="calc-years-val" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.45rem;font-weight:800;color:var(--emerald-950);">5 Years</span>
+              <div class="field-group">
+                <div class="field-row">
+                  <label for="calc-years">Holding Period</label>
+                  <span id="calc-years-val" class="tabular-nums val-big">5 Years</span>
                 </div>
                 <input id="calc-years" type="range" min="1" max="10" step="1" value="5" class="slider-input" />
-                <div style="display:flex;justify-content:space-between;font-size:0.72rem;color:var(--slate-500);margin-top:0.35rem;">
-                  <span>1 Year</span><span>10 Years</span>
-                </div>
+                <div class="range-ends"><span>1 Year</span><span>10 Years</span></div>
               </div>
 
-              <div style="margin-bottom:1.15rem;">
-                <label for="calc-preset" style="display:block;font-size:0.86rem;font-weight:700;color:var(--slate-700);margin-bottom:0.45rem;">Asset Type Preset</label>
+              <div class="field-group">
+                <label for="calc-preset" class="field-lbl">Asset Type Preset</label>
                 <select id="calc-preset" class="field-select">
                   <option value="pre-leased-commercial">Pre-Leased Commercial (9% Rental + 12% Growth)</option>
                   <option value="up-retail-plaza">UP Corridor Retail Unit (8.5% Rental + 14% Growth)</option>
-                  <option value="warehousing-logistics">Warehousing & Logistics (10.5% Rental + 15% Growth)</option>
+                  <option value="warehousing-logistics">Warehousing &amp; Logistics (10.5% Rental + 15% Growth)</option>
                   <option value="grade-a-corporate">Grade-A Corporate Floor (11% Rental + 18% Growth)</option>
                 </select>
-                <p id="calc-preset-sub" style="font-size:0.75rem;color:var(--slate-500);margin-top:0.35rem;"></p>
+                <p id="calc-preset-sub" class="field-hint"></p>
               </div>
 
-              <div class="grid-2" style="background:var(--emerald-50);padding:0.85rem;border-radius:0.85rem;border:1px solid rgba(6,40,29,0.08);margin-bottom:1.15rem;">
+              <div class="grid-2 rate-summary-box">
                 <div>
-                  <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;color:var(--emerald-800);">Assumed Rental Yield</div>
-                  <div id="calc-rental-rate" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:800;">9% p.a.</div>
+                  <div class="rate-lbl">Assumed Rental Yield</div>
+                  <div id="calc-rental-rate" class="tabular-nums rate-val">9% p.a.</div>
                 </div>
                 <div>
-                  <div style="font-size:0.68rem;font-weight:700;text-transform:uppercase;color:var(--emerald-800);">Assumed Appreciation</div>
-                  <div id="calc-growth-rate" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:800;">12% p.a.</div>
+                  <div class="rate-lbl">Assumed Appreciation</div>
+                  <div id="calc-growth-rate" class="tabular-nums rate-val">12% p.a.</div>
                 </div>
               </div>
 
-              <a href="#early-access" class="btn-gold" style="width:100%;padding:0.85rem;">Reserve Priority Allocation →</a>
+              <a href="#early-access" class="btn-gold btn-full">Reserve Priority Allocation →</a>
             </div>
 
-            <div class="panel-box" style="display:flex;flex-direction:column;justify-content:space-between;gap:1rem;">
+            <div class="panel-box panel-results">
               <div>
-                <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(6,40,29,0.09);padding-bottom:0.85rem;margin-bottom:1rem;">
-                  <h3 style="font-size:1.2rem;font-weight:800;color:var(--emerald-950);">Your Estimated Returns</h3>
-                  <span id="res-mode-label" style="font-size:0.75rem;font-weight:600;color:var(--slate-500);">Illustrative Target</span>
+                <div class="panel-head">
+                  <h3>Your Estimated Returns</h3>
+                  <span id="res-mode-label" class="mode-tag">Illustrative Target</span>
                 </div>
 
-                <div style="display:flex;flex-direction:column;gap:0.75rem;">
-                  <div class="result-tile">
+                <div class="result-stack">
+                  <div class="interactive-card result-tile">
                     <div>
-                      <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;color:var(--slate-500);">Total Invested</div>
-                      <div id="res-sqft" style="font-size:0.75rem;color:var(--slate-500);">Target ~50 sq. ft. equivalent</div>
+                      <div class="res-eyebrow">Total Invested</div>
+                      <div id="res-sqft" class="res-sub">Target ~50 sq. ft. equivalent</div>
                     </div>
-                    <div id="res-invested" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:800;color:var(--emerald-950);">₹50,000</div>
+                    <div id="res-invested" class="tabular-nums res-num">₹50,000</div>
                   </div>
 
-                  <div class="result-tile">
+                  <div class="interactive-card result-tile">
                     <div>
-                      <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;color:var(--slate-500);">Estimated Cumulative Rental</div>
-                      <div id="res-rental-annual" class="tabular-nums" style="font-size:0.75rem;color:var(--slate-500);">~₹4,500 / year</div>
+                      <div class="res-eyebrow">Estimated Cumulative Rental</div>
+                      <div id="res-rental-annual" class="tabular-nums res-sub">~₹4,500 / year</div>
                     </div>
-                    <div id="res-rental-total" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:800;color:var(--emerald-700);">₹22,500</div>
+                    <div id="res-rental-total" class="tabular-nums res-num-emerald">₹22,500</div>
                   </div>
 
-                  <div class="result-tile highlight">
+                  <div class="interactive-card result-tile highlight">
                     <div>
-                      <div id="res-years-label" style="font-size:0.7rem;font-weight:700;text-transform:uppercase;color:#6ee7b7;">Projected Total Value (5Y)</div>
-                      <div style="font-size:0.75rem;color:rgba(209,250,229,0.8);">Capital appreciation + cumulative rent</div>
+                      <div id="res-years-label" class="res-eyebrow-mint">Projected Total Value (5Y)</div>
+                      <div class="res-sub-mint">Capital appreciation + cumulative rent</div>
                     </div>
-                    <div id="res-total-range" class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.2rem;font-weight:800;color:#fbbf24;text-align:right;">₹1,04,872 – ₹1,16,678</div>
+                    <div id="res-total-range" class="tabular-nums res-num-gold">₹1,04,872 – ₹1,16,678</div>
                   </div>
                 </div>
 
-                <div style="margin-top:1.1rem;background:#ffffff;border:1px solid var(--slate-200);border-radius:0.9rem;padding:0.95rem;">
-                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
-                    <span style="font-size:0.72rem;font-weight:800;text-transform:uppercase;color:var(--slate-600);">Year-by-Year Wealth Trajectory</span>
-                    <span style="font-size:0.7rem;font-weight:700;color:var(--slate-600);">■ Asset Value &nbsp; <span style="color:#d97706;">■ Rental</span></span>
+                <div class="chart-card">
+                  <div class="chart-head">
+                    <span>Year-by-Year Wealth Trajectory</span>
+                    <span>■ Asset Value &nbsp; <span class="legend-gold">■ Rental</span></span>
                   </div>
                   <div id="calc-chart" class="chart-bars"></div>
                 </div>
               </div>
 
-              <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:0.8rem;padding:0.8rem;font-size:0.74rem;color:var(--slate-700);">
+              <div class="notice-amber">
                 <strong>Illustrative Notice:</strong> Figures shown are pre-tax model projections only, not guaranteed returns. Actual outcomes depend on occupancy, maintenance costs, SPV fees, and market liquidity.
               </div>
             </div>
@@ -411,40 +441,100 @@
     <!-- 4. HOW IT WORKS -->
     <section id="how-it-works" class="section-padded section-alt">
       <div class="container">
-        <div class="emerald-banner">
+        <div class="emerald-banner reveal-up">
           <div>
-            <span style="display:inline-block;padding:0.25rem 0.7rem;border-radius:999px;background:rgba(16,185,129,0.2);border:1px solid rgba(52,211,153,0.35);font-size:0.7rem;font-weight:800;color:#6ee7b7;text-transform:uppercase;">Investor Journey</span>
-            <h2 style="margin-top:0.55rem;font-size:clamp(1.6rem,3vw,2.25rem);font-weight:800;">4 Simple Steps to Structured Property Participation</h2>
-            <p style="margin-top:0.35rem;color:rgba(209,250,229,0.85);font-size:0.9rem;">From discovering curated commercial assets to transparent reporting and lawful exit mechanisms.</p>
+            <span class="banner-pill-mint">Investor Journey</span>
+            <h2 class="banner-title">4 Simple Steps to Structured Property Participation</h2>
+            <p class="banner-sub">From discovering curated commercial assets to transparent reporting and lawful exit mechanisms.</p>
           </div>
         </div>
-        <div class="card-shell">
+
+        <div class="card-shell reveal-up">
           <div class="grid-2">
-            <div class="info-card">
-              <div style="font-size:0.75rem;font-weight:800;color:#d97706;">STEP 01</div>
-              <h3 style="margin-top:0.25rem;font-size:1.2rem;font-weight:800;">Discover & Review</h3>
-              <p style="margin-top:0.35rem;font-size:0.88rem;color:var(--slate-600);">Inspect location, independent valuation, 30-year title diligence chain, active lease status, costs, and downside scenarios.</p>
-            </div>
-            <div class="info-card">
-              <div style="font-size:0.75rem;font-weight:800;color:#d97706;">STEP 02</div>
-              <h3 style="margin-top:0.25rem;font-size:1.2rem;font-weight:800;">Complete Digital KYC</h3>
-              <p style="margin-top:0.35rem;font-size:0.88rem;color:var(--slate-600);">Verify PAN, Aadhaar, bank details, and eligibility checks while reviewing all SPV disclosures and risk terms upfront.</p>
-            </div>
-            <div class="info-card">
-              <div style="font-size:0.75rem;font-weight:800;color:#d97706;">STEP 03</div>
-              <h3 style="margin-top:0.25rem;font-size:1.2rem;font-weight:800;">Participate Digitally</h3>
-              <p style="margin-top:0.35rem;font-size:0.88rem;color:var(--slate-600);">Participate through a counsel-approved instrument and permitted banking, escrow, and custody flows (₹1,000 target ambition).</p>
-            </div>
-            <div class="info-card">
-              <div style="font-size:0.75rem;font-weight:800;color:#d97706;">STEP 04</div>
-              <h3 style="margin-top:0.25rem;font-size:1.2rem;font-weight:800;">Track & Exit</h3>
-              <p style="margin-top:0.35rem;font-size:0.88rem;color:var(--slate-600);">Monitor distribution reports digitally and exit only where a lawful transfer or resale mechanism exists.</p>
-            </div>
+            <article class="interactive-card step-card reveal-up" style="--delay: 0ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </div>
+                <span class="status-badge status-live"><span class="status-dot"></span>DATA ROOM OPEN</span>
+              </div>
+              <div class="icard-eyebrow">01 / DISCOVERY &amp; DILIGENCE</div>
+              <h3>Discover &amp; Review</h3>
+              <p class="icard-desc">Inspect location, independent valuation, 30-year title diligence chain, active lease status, costs, and downside scenarios.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>30-year title &amp; encumbrance verification</li>
+                <li><span class="chk">✓</span>Tenant lease &amp; downside stress reports</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Step 01 of 04</span>
+                <a href="#legal" class="icard-action">View diligence framework ↗</a>
+              </div>
+            </article>
+
+            <article class="interactive-card step-card reveal-up" style="--delay: 80ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="5" rx="2"/><circle cx="9" cy="12" r="2"/><path d="M15 10h3M15 14h2"/></svg>
+                </div>
+                <span class="status-badge status-live"><span class="status-dot"></span>DIGITAL ONBOARDING</span>
+              </div>
+              <div class="icard-eyebrow">02 / COMPLIANCE &amp; KYC</div>
+              <h3>Complete Digital KYC</h3>
+              <p class="icard-desc">Verify PAN, Aadhaar, bank details, and eligibility checks while reviewing all SPV disclosures and risk terms upfront.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Instant PAN, Aadhaar &amp; bank verification</li>
+                <li><span class="chk">✓</span>Upfront SPV &amp; risk disclosure sign-off</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Step 02 of 04</span>
+                <a href="#early-access" class="icard-action">Join early access ↗</a>
+              </div>
+            </article>
+
+            <article class="interactive-card step-card reveal-up" style="--delay: 160ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box icon-gold">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <span class="status-badge status-amber"><span class="status-dot"></span>ESCROW PROTECTED</span>
+              </div>
+              <div class="icard-eyebrow">03 / CAPITAL ALLOCATION</div>
+              <h3>Participate Digitally</h3>
+              <p class="icard-desc">Participate through a counsel-approved instrument and permitted banking, escrow, and custody flows (₹1,000 target ambition).</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Counsel-approved SPV instrument</li>
+                <li><span class="chk">✓</span>Regulated banking &amp; escrow settlement</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Step 03 of 04</span>
+                <a href="#calculator" class="icard-action">Calculate ticket ↗</a>
+              </div>
+            </article>
+
+            <article class="interactive-card step-card reveal-up" style="--delay: 240ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                </div>
+                <span class="status-badge status-live"><span class="status-dot"></span>PORTFOLIO REPORTING</span>
+              </div>
+              <div class="icard-eyebrow">04 / DISTRIBUTIONS &amp; LIQUIDITY</div>
+              <h3>Track &amp; Exit</h3>
+              <p class="icard-desc">Monitor distribution reports digitally and exit only where a lawful transfer or resale mechanism exists.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Periodic rental &amp; valuation statements</li>
+                <li><span class="chk">✓</span>Lawful SPV unit transfer mechanisms</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Step 04 of 04</span>
+                <a href="#investor-deck" class="icard-action">Explore roadmap ↗</a>
+              </div>
+            </article>
           </div>
 
-          <div style="margin-top:1.5rem;background:var(--emerald-950);color:#ffffff;border-radius:1rem;padding:1rem 1.35rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
-            <strong style="font-family:'Space Grotesk',sans-serif;font-size:1.05rem;">✓ Transparent. Secure. Compliant.</strong>
-            <span style="font-size:0.76rem;color:rgba(209,250,229,0.85);">No promise of instant liquidity, fixed returns, or automatic title ownership.</span>
+          <div class="compliance-strip">
+            <strong>✓ Transparent. Secure. Compliant.</strong>
+            <span>No promise of instant liquidity, fixed returns, or automatic title ownership.</span>
           </div>
         </div>
       </div>
@@ -453,38 +543,96 @@
     <!-- 5. LEGAL & SECURITY -->
     <section id="legal" class="section-padded">
       <div class="container">
-        <div class="emerald-banner">
+        <div class="emerald-banner reveal-up">
           <div>
-            <span style="display:inline-block;padding:0.25rem 0.7rem;border-radius:999px;background:rgba(245,158,11,0.2);border:1px solid rgba(251,191,36,0.4);font-size:0.7rem;font-weight:800;color:#fcd34d;text-transform:uppercase;">Governance & Risk Architecture</span>
-            <h2 style="margin-top:0.55rem;font-size:clamp(1.6rem,3vw,2.25rem);font-weight:800;">Institutional-Grade Governance & Transparency</h2>
-            <p style="margin-top:0.35rem;color:rgba(209,250,229,0.85);font-size:0.9rem;">Specialist regulatory opinions, independent diligence, and ring-fenced escrow controls.</p>
+            <span class="banner-pill-amber">Governance &amp; Risk Architecture</span>
+            <h2 class="banner-title">Institutional-Grade Governance &amp; Transparency</h2>
+            <p class="banner-sub">Specialist regulatory opinions, independent diligence, and ring-fenced escrow controls.</p>
           </div>
-          <div style="background:rgba(6,40,29,0.75);border:1px solid #10533c;padding:0.55rem 0.9rem;border-radius:0.7rem;font-size:0.75rem;font-weight:700;color:#d1fae5;">
-            Operator: PRIYA NOVATECH PRIVATE LIMITED
-          </div>
+          <div class="operator-pill">Operator: PRIYA NOVATECH PRIVATE LIMITED</div>
         </div>
-        <div class="card-shell">
+
+        <div class="card-shell reveal-up">
           <div class="grid-4">
-            <div class="info-card">
-              <div style="font-size:0.7rem;font-weight:800;color:#b45309;text-transform:uppercase;">SPV Architecture</div>
-              <h3 style="margin-top:0.4rem;font-size:1.05rem;font-weight:800;">Asset-Specific Vehicles</h3>
-              <p style="margin-top:0.35rem;font-size:0.82rem;color:var(--slate-600);">Separate legal structures evaluated per property under Companies Act, SEBI, RERA, and tax laws.</p>
-            </div>
-            <div class="info-card">
-              <div style="font-size:0.7rem;font-weight:800;color:#b45309;text-transform:uppercase;">Title & Approvals</div>
-              <h3 style="margin-top:0.4rem;font-size:1.05rem;font-weight:800;">Independent Diligence</h3>
-              <p style="margin-top:0.35rem;font-size:0.82rem;color:var(--slate-600);">Independent 30-year title chain, encumbrance, land-use approval, litigation, valuation, and lease review.</p>
-            </div>
-            <div class="info-card">
-              <div style="font-size:0.7rem;font-weight:800;color:#b45309;text-transform:uppercase;">Escrow & Custody</div>
-              <h3 style="margin-top:0.4rem;font-size:1.05rem;font-weight:800;">Regulated Fund Controls</h3>
-              <p style="margin-top:0.35rem;font-size:0.82rem;color:var(--slate-600);">Only legally permitted banking, escrow, and custody arrangements with strict audited reconciliations.</p>
-            </div>
-            <div class="info-card">
-              <div style="font-size:0.7rem;font-weight:800;color:#b45309;text-transform:uppercase;">Investor Rights</div>
-              <h3 style="margin-top:0.4rem;font-size:1.05rem;font-weight:800;">Complete Document Access</h3>
-              <p style="margin-top:0.35rem;font-size:0.82rem;color:var(--slate-600);">Full data room documenting voting, information, transfer, distribution, conflict, and enforcement rights.</p>
-            </div>
+            <article class="interactive-card gov-card reveal-up" style="--delay: 0ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                </div>
+                <span class="status-badge status-live"><span class="status-dot"></span>RING-FENCED</span>
+              </div>
+              <div class="icard-eyebrow">01 / SPV ARCHITECTURE</div>
+              <h3>Asset-Specific Vehicles</h3>
+              <p class="icard-desc">Separate legal structures evaluated per property under Companies Act, SEBI, RERA, and tax laws.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Isolated asset liability per SPV</li>
+                <li><span class="chk">✓</span>Statutory &amp; tax counsel vetting</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Companies Act / RERA</span>
+                <span class="icard-action">Structured entity</span>
+              </div>
+            </article>
+
+            <article class="interactive-card gov-card reveal-up" style="--delay: 80ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+                </div>
+                <span class="status-badge status-live"><span class="status-dot"></span>30-YR CHAIN</span>
+              </div>
+              <div class="icard-eyebrow">02 / TITLE &amp; APPROVALS</div>
+              <h3>Independent Diligence</h3>
+              <p class="icard-desc">Independent 30-year title chain, encumbrance, land-use approval, litigation, valuation, and lease review.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Zero-encumbrance &amp; litigation check</li>
+                <li><span class="chk">✓</span>Third-party RICS/registered valuation</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Independent Audit</span>
+                <span class="icard-action">Verified title</span>
+              </div>
+            </article>
+
+            <article class="interactive-card gov-card reveal-up" style="--delay: 160ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box icon-gold">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <span class="status-badge status-amber"><span class="status-dot"></span>CUSTODY FLOW</span>
+              </div>
+              <div class="icard-eyebrow">03 / ESCROW &amp; CUSTODY</div>
+              <h3>Regulated Fund Controls</h3>
+              <p class="icard-desc">Only legally permitted banking, escrow, and custody arrangements with strict audited reconciliations.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Segregated investor escrow accounts</li>
+                <li><span class="chk">✓</span>Milestone-based fund release</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Audited Banking</span>
+                <span class="icard-action">Escrow standard</span>
+              </div>
+            </article>
+
+            <article class="interactive-card gov-card reveal-up" style="--delay: 240ms;">
+              <div class="icard-top">
+                <div class="icard-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </div>
+                <span class="status-badge status-live"><span class="status-dot"></span>FULL DISCLOSURE</span>
+              </div>
+              <div class="icard-eyebrow">04 / INVESTOR RIGHTS</div>
+              <h3>Complete Document Access</h3>
+              <p class="icard-desc">Full data room documenting voting, information, transfer, distribution, conflict, and enforcement rights.</p>
+              <ul class="icard-checklist">
+                <li><span class="chk">✓</span>Clear voting &amp; distribution waterfall</li>
+                <li><span class="chk">✓</span>Conflict &amp; enforcement charter</li>
+              </ul>
+              <div class="icard-footer">
+                <span class="icard-meta">Digital Data Room</span>
+                <span class="icard-action">Investor charter</span>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -493,97 +641,120 @@
     <!-- 6. PILOT OPPORTUNITIES & PRIORITY WAITLIST -->
     <section id="early-access" class="section-padded section-alt">
       <div class="container">
-        <div class="emerald-banner">
+        <div class="emerald-banner reveal-up">
           <div>
-            <span style="display:inline-block;padding:0.25rem 0.7rem;border-radius:999px;background:rgba(245,158,11,0.2);border:1px solid rgba(251,191,36,0.4);font-size:0.7rem;font-weight:800;color:#fcd34d;text-transform:uppercase;">Early Access & Pilot Pipeline</span>
-            <h2 style="margin-top:0.55rem;font-size:clamp(1.6rem,3vw,2.25rem);font-weight:800;">Get Priority Access to Our First Pilot Asset</h2>
-            <p style="margin-top:0.35rem;color:rgba(209,250,229,0.85);font-size:0.9rem;">Register for pilot diligence alerts or seed / strategic conversations across the Uttar Pradesh corridor.</p>
+            <span class="banner-pill-amber">Early Access &amp; Pilot Pipeline</span>
+            <h2 class="banner-title">Get Priority Access to Our First Pilot Asset</h2>
+            <p class="banner-sub">Register for pilot diligence alerts or seed / strategic conversations across the Uttar Pradesh corridor.</p>
           </div>
         </div>
 
-        <div class="card-shell">
+        <div class="card-shell reveal-up">
           <div class="waitlist-grid">
             <div class="panel-box">
-              <h3 style="font-size:1.3rem;font-weight:800;color:var(--emerald-950);">Join Priority Waitlist</h3>
-              <p style="font-size:0.82rem;color:var(--slate-600);margin-top:0.25rem;">Expression of interest only. No payment is collected here.</p>
+              <h3 class="panel-title-lg">Join Priority Waitlist</h3>
+              <p class="panel-sub-sm">Expression of interest only. No payment is collected here.</p>
 
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;background:#e2e8f0;padding:0.25rem;border-radius:0.7rem;margin-top:0.9rem;">
-                <button type="button" data-role="Retail Investor" class="role-toggle-btn" style="border:none;border-radius:0.55rem;padding:0.48rem;font-size:0.75rem;font-weight:800;background:#06281d;color:#fff;cursor:pointer;">Retail Investor</button>
-                <button type="button" data-role="Seed / Strategic Partner" class="role-toggle-btn" style="border:none;border-radius:0.55rem;padding:0.48rem;font-size:0.75rem;font-weight:800;background:transparent;color:#475569;cursor:pointer;">Seed / Strategic Partner</button>
+              <div class="role-switch">
+                <button type="button" data-role="Retail Investor" class="role-toggle-btn active">Retail Investor</button>
+                <button type="button" data-role="Seed / Strategic Partner" class="role-toggle-btn">Seed / Strategic Partner</button>
               </div>
 
-              <form id="waitlist-form" action="https://formspree.io/f/xeakjjgz" method="post" style="margin-top:1rem;display:flex;flex-direction:column;gap:0.8rem;">
+              <form id="waitlist-form" action="https://formspree.io/f/xeakjjgz" method="post" class="wl-form">
                 <div>
-                  <label for="wl-name" style="display:block;font-size:0.72rem;font-weight:800;text-transform:uppercase;color:var(--slate-600);margin-bottom:0.25rem;">Full Name</label>
+                  <label for="wl-name" class="input-lbl">Full Name</label>
                   <input id="wl-name" name="name" type="text" required placeholder="e.g. Aarav Sharma" class="field-input" />
                 </div>
                 <div>
-                  <label for="wl-phone" style="display:block;font-size:0.72rem;font-weight:800;text-transform:uppercase;color:var(--slate-600);margin-bottom:0.25rem;">Mobile Number (WhatsApp)</label>
+                  <label for="wl-phone" class="input-lbl">Mobile Number (WhatsApp)</label>
                   <input id="wl-phone" name="phone" type="tel" required placeholder="+91 98XXXXXXXX" class="field-input" />
                 </div>
                 <div>
-                  <label for="wl-email" style="display:block;font-size:0.72rem;font-weight:800;text-transform:uppercase;color:var(--slate-600);margin-bottom:0.25rem;">Email ID</label>
+                  <label for="wl-email" class="input-lbl">Email ID</label>
                   <input id="wl-email" name="email" type="email" required placeholder="you@domain.com" class="field-input" />
                 </div>
                 <div>
-                  <label for="wl-ticket" style="display:block;font-size:0.72rem;font-weight:800;text-transform:uppercase;color:var(--slate-600);margin-bottom:0.25rem;">Preferred Indicative Ticket</label>
+                  <label for="wl-ticket" class="input-lbl">Preferred Indicative Ticket</label>
                   <select id="wl-ticket" name="indicative_ticket" class="field-select">
                     <option value="₹1,000 – ₹10,000">₹1,000 – ₹10,000 (Micro-Participation)</option>
                     <option value="₹10,000 – ₹50,000" selected>₹10,000 – ₹50,000</option>
                     <option value="₹50,000 – ₹2,50,000">₹50,000 – ₹2,50,000</option>
-                    <option value="₹2,50,000+ / Seed & Strategic">₹2,50,000+ / Seed & Strategic</option>
+                    <option value="₹2,50,000+ / Seed & Strategic">₹2,50,000+ / Seed &amp; Strategic</option>
                   </select>
                 </div>
                 <input type="hidden" name="investor_role" value="Retail Investor" />
                 <p id="wl-error" role="alert" hidden></p>
-                <button type="submit" class="btn-gold" style="width:100%;padding:0.85rem;">Join Priority Waitlist →</button>
+                <button type="submit" class="btn-gold btn-full">Join Priority Waitlist →</button>
               </form>
 
-              <div id="waitlist-success" style="display:none;margin-top:1.1rem;background:var(--emerald-50);border:1px solid #6ee7b7;border-radius:1rem;padding:1.25rem;text-align:center;">
-                <h4 style="font-size:1.1rem;font-weight:800;color:var(--emerald-950);">✓ Priority Waitlist Confirmed</h4>
-                <p id="wl-confirm-text" style="font-size:0.84rem;color:var(--slate-700);margin-top:0.45rem;"></p>
-                <a id="wl-wa-link" href="#" target="_blank" rel="noreferrer" class="btn-emerald" style="margin-top:0.85rem;width:100%;">Connect on WhatsApp (+91 8299393771)</a>
-                <button id="wl-reset-btn" type="button" style="margin-top:0.65rem;background:none;border:none;color:var(--emerald-800);font-size:0.76rem;font-weight:700;cursor:pointer;text-decoration:underline;">Submit another registration</button>
+              <div id="waitlist-success" class="wl-success">
+                <h4>✓ Priority Waitlist Confirmed</h4>
+                <p id="wl-confirm-text"></p>
+                <a id="wl-wa-link" href="#" target="_blank" rel="noreferrer" class="btn-emerald btn-full">Connect on WhatsApp (+91 8299393771)</a>
+                <button id="wl-reset-btn" type="button" class="link-reset">Submit another registration</button>
               </div>
             </div>
 
-            <div style="display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem;">
+            <div class="pipeline-col">
               <div>
-                <h3 style="font-size:1.3rem;font-weight:800;color:var(--emerald-950);">Our Upcoming Pilot Pipeline (Uttar Pradesh Corridor)</h3>
-                <p style="font-size:0.82rem;color:var(--slate-500);margin-top:0.2rem;">Pipeline under initial title screening — not represented as cleared or owned inventory yet.</p>
+                <h3 class="panel-title-lg">Our Upcoming Pilot Pipeline (Uttar Pradesh Corridor)</h3>
+                <p class="panel-sub-sm">Pipeline under initial title screening — not represented as cleared or owned inventory yet.</p>
 
                 <div class="grid-2" style="margin-top:1rem;">
-                  <div class="pilot-card">
-                    <img src="./pilot-kanpur-lucknow.jpg" alt="Kanpur Lucknow Unnao Commercial Corridor" />
-                    <div style="padding:1rem;">
-                      <div style="font-size:0.68rem;font-weight:800;color:var(--emerald-700);text-transform:uppercase;">Phase 1 • Pilot in UP</div>
-                      <h4 style="margin-top:0.2rem;font-size:1rem;font-weight:800;">Kanpur–Lucknow–Unnao Corridor</h4>
-                      <p style="font-size:0.78rem;color:var(--slate-600);margin-top:0.25rem;">Pre-leased commercial units • Ticket ₹50L – ₹2.5Cr • Target 8.5%–10.5% p.a.*</p>
+                  <article class="interactive-card pilot-card">
+                    <div class="pilot-img-wrap">
+                      <img src="./pilot-kanpur-lucknow.jpg" alt="Kanpur Lucknow Unnao Commercial Corridor" />
+                      <span class="status-badge status-live pilot-badge"><span class="status-dot"></span>PHASE 1 • SCREENING</span>
                     </div>
-                  </div>
-                  <div class="pilot-card">
-                    <img src="./phase2-institutional-park.jpg" alt="Grade-A Corporate Floors and Logistics Parks" />
-                    <div style="padding:1rem;">
-                      <div style="font-size:0.68rem;font-weight:800;color:#b45309;text-transform:uppercase;">Phase 2 • Institutional Scale</div>
-                      <h4 style="margin-top:0.2rem;font-size:1rem;font-weight:800;">Grade-A Offices & Warehousing</h4>
-                      <p style="font-size:0.78rem;color:var(--slate-600);margin-top:0.25rem;">Corporate floors & logistics • Ticket ₹5Cr – ₹25Cr • Target 9.5%–11.0% p.a.*</p>
+                    <div class="pilot-body">
+                      <div class="icard-eyebrow">01 / UP COMMERCIAL CORRIDOR</div>
+                      <h4>Kanpur–Lucknow–Unnao Corridor</h4>
+                      <p class="icard-desc">Pre-leased commercial units • Ticket ₹50L – ₹2.5Cr • Target 8.5%–10.5% p.a.*</p>
+                      <ul class="icard-checklist">
+                        <li><span class="chk">✓</span>High-street &amp; corporate retail bays</li>
+                        <li><span class="chk">✓</span>Initial title &amp; lease screening active</li>
+                      </ul>
+                      <div class="icard-footer">
+                        <span class="icard-meta">Under Diligence</span>
+                        <a href="#calculator" class="icard-action">Model returns ↗</a>
+                      </div>
                     </div>
-                  </div>
+                  </article>
+
+                  <article class="interactive-card pilot-card">
+                    <div class="pilot-img-wrap">
+                      <img src="./phase2-institutional-park.jpg" alt="Grade-A Corporate Floors and Logistics Parks" />
+                      <span class="status-badge status-amber pilot-badge"><span class="status-dot"></span>PHASE 2 • PIPELINE</span>
+                    </div>
+                    <div class="pilot-body">
+                      <div class="icard-eyebrow">02 / INSTITUTIONAL SCALE</div>
+                      <h4>Grade-A Offices &amp; Warehousing</h4>
+                      <p class="icard-desc">Corporate floors &amp; logistics • Ticket ₹5Cr – ₹25Cr • Target 9.5%–11.0% p.a.*</p>
+                      <ul class="icard-checklist">
+                        <li><span class="chk">✓</span>Long-tenure corporate &amp; 3PL tenants</li>
+                        <li><span class="chk">✓</span>Post-pilot institutional expansion</li>
+                      </ul>
+                      <div class="icard-footer">
+                        <span class="icard-meta">Upcoming Phase</span>
+                        <a href="#investor-deck" class="icard-action">View blueprint ↗</a>
+                      </div>
+                    </div>
+                  </article>
                 </div>
               </div>
 
-              <div style="background:var(--emerald-950);color:#ffffff;border-radius:1rem;padding:1.15rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;">
+              <div class="pipeline-stats">
                 <div>
-                  <div class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:800;color:#fbbf24;">250,000+</div>
-                  <div style="font-size:0.72rem;color:rgba(209,250,229,0.8);">Year 3 Target Registered Users</div>
+                  <div class="tabular-nums stat-gold">250,000+</div>
+                  <div class="stat-lbl">Year 3 Target Registered Users</div>
                 </div>
                 <div>
-                  <div class="tabular-nums" style="font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:800;color:#fbbf24;">₹85 Crore</div>
-                  <div style="font-size:0.72rem;color:rgba(209,250,229,0.8);">Year 3 Illustrative AUM Target</div>
+                  <div class="tabular-nums stat-gold">₹85 Crore</div>
+                  <div class="stat-lbl">Year 3 Illustrative AUM Target</div>
                 </div>
                 <div>
-                  <div style="font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:800;color:#fbbf24;">UP Corridor</div>
-                  <div style="font-size:0.72rem;color:rgba(209,250,229,0.8);">Phase 1 Pilot Strategy</div>
+                  <div class="stat-gold">UP Corridor</div>
+                  <div class="stat-lbl">Phase 1 Pilot Strategy</div>
                 </div>
               </div>
             </div>
@@ -595,53 +766,88 @@
     <!-- 7. INVESTOR DECK & BLUEPRINT -->
     <section id="investor-deck" class="section-padded">
       <div class="container">
-        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.5rem;">
+        <div class="deck-header reveal-up">
           <div>
-            <div class="section-eyebrow">Investor Pitch Deck & Blueprint</div>
-            <h2 class="section-heading">Executive Summary & Seed Blueprint</h2>
+            <div class="section-eyebrow">Investor Pitch Deck &amp; Blueprint</div>
+            <h2 class="section-heading">Executive Summary &amp; Seed Blueprint</h2>
           </div>
-          <div style="background:#fffbeb;border:1px solid #fcd34d;padding:0.55rem 0.9rem;border-radius:0.7rem;font-size:0.8rem;font-weight:800;color:var(--emerald-950);">
-            Seed Funding Sought: <span style="color:#b45309;">₹75 Lakh – ₹1 Crore</span>
+          <div class="seed-pill">
+            Seed Funding Sought: <span>₹75 Lakh – ₹1 Crore</span>
           </div>
         </div>
 
         <div class="tab-bar">
-          <button type="button" data-tab="market" class="tab-btn active">Market & Business Model</button>
+          <button type="button" data-tab="market" class="tab-btn active">Market &amp; Business Model</button>
           <button type="button" data-tab="financials" class="tab-btn">3-Year Projections</button>
           <button type="button" data-tab="seed" class="tab-btn">Seed Ask (₹75L–₹1Cr)</button>
-          <button type="button" data-tab="team" class="tab-btn">Roadmap & Team</button>
+          <button type="button" data-tab="team" class="tab-btn">Roadmap &amp; Team</button>
           <button type="button" data-tab="faqs" class="tab-btn">FAQs</button>
         </div>
 
-        <div style="border:1px solid var(--slate-200);border-radius:1.25rem;background:#f8faf9;padding:1.75rem;">
+        <div class="deck-shell">
           <div data-panel="market" class="tab-panel active">
-            <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:1rem;">Market Opportunity (TAM • SAM • SOM) & Fee Model</h3>
+            <h3 class="deck-subhead">Market Opportunity (TAM • SAM • SOM) &amp; Fee Model</h3>
             <div class="grid-4">
-              <div class="info-card" style="background:var(--emerald-950);color:#fff;">
-                <div style="font-size:0.7rem;font-weight:800;color:#fbbf24;">TAM • BY 2030</div>
-                <div style="font-size:1.65rem;font-weight:800;margin-top:0.35rem;">~$1 Trillion</div>
-                <p style="font-size:0.76rem;color:rgba(209,250,229,0.8);margin-top:0.3rem;">Indian real estate opportunity estimate.</p>
-              </div>
-              <div class="info-card">
-                <div style="font-size:0.7rem;font-weight:800;color:var(--emerald-700);">SAM • FRACTIONAL</div>
-                <div style="font-size:1.65rem;font-weight:800;margin-top:0.35rem;">₹5,000+ Cr</div>
-                <p style="font-size:0.76rem;color:var(--slate-600);margin-top:0.3rem;">Addressable fractional/alternative segment.</p>
-              </div>
-              <div class="info-card">
-                <div style="font-size:0.7rem;font-weight:800;color:#b45309;">SOURCING & MGMT FEES</div>
-                <div style="font-size:1.35rem;font-weight:800;margin-top:0.35rem;">1.5–2.5% | 0.75–1%</div>
-                <p style="font-size:0.76rem;color:var(--slate-600);margin-top:0.3rem;">Indicative setup + annual management fee.</p>
-              </div>
-              <div class="info-card">
-                <div style="font-size:0.7rem;font-weight:800;color:#b45309;">TRANSFER & CARRY</div>
-                <div style="font-size:1.35rem;font-weight:800;margin-top:0.35rem;">1–1.5% | 10–15%</div>
-                <p style="font-size:0.76rem;color:var(--slate-600);margin-top:0.3rem;">Lawful transfer fee + carry above hurdle.</p>
-              </div>
+              <article class="interactive-card deck-card deck-card-emerald">
+                <div class="icard-top">
+                  <div class="icard-icon-box icon-dark-gold">TAM</div>
+                  <span class="status-badge status-emerald-dark"><span class="status-dot"></span>BY 2030</span>
+                </div>
+                <div class="icard-eyebrow" style="color:#6ee7b7;">01 / TOTAL ADDRESSABLE MARKET</div>
+                <div class="metric-value" style="color:#fff;">~$1 Trillion</div>
+                <p class="icard-desc" style="color:rgba(209,250,229,0.85);">Indian real estate sector opportunity estimate by 2030.</p>
+                <div class="icard-footer" style="border-color:rgba(16,185,129,0.25);">
+                  <span class="icard-meta" style="color:#a7f3d0;">Macro Opportunity</span>
+                  <span class="icard-action" style="color:#fbbf24;">India PropTech</span>
+                </div>
+              </article>
+
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box">SAM</div>
+                  <span class="status-badge status-live"><span class="status-dot"></span>FRACTIONAL</span>
+                </div>
+                <div class="icard-eyebrow">02 / SERVICEABLE MARKET</div>
+                <div class="metric-value">₹5,000+ Cr</div>
+                <p class="icard-desc">Addressable fractional and alternative commercial real estate segment.</p>
+                <div class="icard-footer">
+                  <span class="icard-meta">Retail &amp; HNI Demand</span>
+                  <span class="icard-action">High Growth</span>
+                </div>
+              </article>
+
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box icon-gold">FEE</div>
+                  <span class="status-badge status-amber"><span class="status-dot"></span>RECURRING</span>
+                </div>
+                <div class="icard-eyebrow">03 / SOURCING &amp; MGMT</div>
+                <div class="metric-value" style="font-size:1.35rem;">1.5–2.5% | 0.75–1%</div>
+                <p class="icard-desc">Indicative SPV setup &amp; sourcing fee plus annual asset management fee.</p>
+                <div class="icard-footer">
+                  <span class="icard-meta">Platform Revenue</span>
+                  <span class="icard-action">Unit Economics</span>
+                </div>
+              </article>
+
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box icon-gold">EXIT</div>
+                  <span class="status-badge status-amber"><span class="status-dot"></span>PERFORMANCE</span>
+                </div>
+                <div class="icard-eyebrow">04 / TRANSFER &amp; CARRY</div>
+                <div class="metric-value" style="font-size:1.35rem;">1–1.5% | 10–15%</div>
+                <p class="icard-desc">Lawful secondary transfer fee plus performance carry above hurdle rate.</p>
+                <div class="icard-footer">
+                  <span class="icard-meta">Aligned Incentives</span>
+                  <span class="icard-action">Hurdle Linked</span>
+                </div>
+              </article>
             </div>
           </div>
 
           <div data-panel="financials" class="tab-panel">
-            <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:1rem;">Three-Year Illustrative Projections (FY27 – FY29)</h3>
+            <h3 class="deck-subhead">Three-Year Illustrative Projections (FY27 – FY29)</h3>
             <div style="overflow-x:auto;">
               <table class="data-table">
                 <thead>
@@ -660,46 +866,86 @@
           </div>
 
           <div data-panel="seed" class="tab-panel">
-            <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:0.6rem;">Seed Funding Ask: ₹75 Lakh – ₹1 Crore</h3>
-            <p style="font-size:0.86rem;color:var(--slate-600);margin-bottom:1rem;">Milestone-based deployment across product security, regulatory opinions, UP pilot operations, and investor acquisition.</p>
+            <h3 class="deck-subhead">Seed Funding Ask: ₹75 Lakh – ₹1 Crore</h3>
+            <p class="panel-sub-sm" style="margin-bottom:1rem;">Milestone-based deployment across product security, regulatory opinions, UP pilot operations, and investor acquisition.</p>
             <div class="grid-2">
-              <div class="info-card"><strong>Product, Tech & Security — 35%</strong> (₹30–35 Lakh)</div>
-              <div class="info-card"><strong>Marketing & Acquisition — 30%</strong> (₹22–30 Lakh)</div>
-              <div class="info-card"><strong>Legal, SPV & Compliance — 20%</strong> (₹15–20 Lakh)</div>
-              <div class="info-card"><strong>Pilot Operations & Team — 15%</strong> (₹8–15 Lakh)</div>
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box">35%</div>
+                  <span class="status-badge status-live"><span class="status-dot"></span>CORE PLATFORM</span>
+                </div>
+                <div class="icard-eyebrow">01 / ALLOCATION</div>
+                <h4>Product, Tech &amp; Security</h4>
+                <p class="icard-desc">₹30–35 Lakh allocated toward KYC workflows, investor dashboard, escrow integration, and security audits.</p>
+              </article>
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box icon-gold">30%</div>
+                  <span class="status-badge status-amber"><span class="status-dot"></span>GROWTH</span>
+                </div>
+                <div class="icard-eyebrow">02 / ALLOCATION</div>
+                <h4>Marketing &amp; Acquisition</h4>
+                <p class="icard-desc">₹22–30 Lakh allocated toward retail investor education, digital funnels, and UP corridor community outreach.</p>
+              </article>
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box">20%</div>
+                  <span class="status-badge status-live"><span class="status-dot"></span>GOVERNANCE</span>
+                </div>
+                <div class="icard-eyebrow">03 / ALLOCATION</div>
+                <h4>Legal, SPV &amp; Compliance</h4>
+                <p class="icard-desc">₹15–20 Lakh allocated toward specialist regulatory counsel opinions, SPV templates, and title diligence.</p>
+              </article>
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box icon-gold">15%</div>
+                  <span class="status-badge status-amber"><span class="status-dot"></span>EXECUTION</span>
+                </div>
+                <div class="icard-eyebrow">04 / ALLOCATION</div>
+                <h4>Pilot Operations &amp; Team</h4>
+                <p class="icard-desc">₹8–15 Lakh allocated toward on-ground Kanpur–Lucknow–Unnao asset sourcing and core operations.</p>
+              </article>
             </div>
           </div>
 
           <div data-panel="team" class="tab-panel">
-            <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:1rem;">Founding Leadership & Roadmap</h3>
+            <h3 class="deck-subhead">Founding Leadership &amp; Roadmap</h3>
             <div class="grid-2">
-              <div class="info-card">
-                <h4 style="font-size:1.05rem;font-weight:800;">KULDEEP PAL</h4>
-                <div style="font-size:0.78rem;font-weight:700;color:#b45309;">Co-Founder & Executive Director</div>
-                <p style="font-size:0.82rem;color:var(--slate-600);margin-top:0.35rem;">Real-estate execution, property documentation, title diligence, and digital platform development. Phone/WhatsApp: +91 8299393771.</p>
-              </div>
-              <div class="info-card">
-                <h4 style="font-size:1.05rem;font-weight:800;">PAL PRIYA ASHOK KUMAR</h4>
-                <div style="font-size:0.78rem;font-weight:700;color:#b45309;">Co-Founder & Director</div>
-                <p style="font-size:0.82rem;color:var(--slate-600);margin-top:0.35rem;">Corporate governance, operational compliance, statutory alignment, and strategic execution.</p>
-              </div>
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box">KP</div>
+                  <span class="status-badge status-live"><span class="status-dot"></span>EXECUTIVE DIRECTOR</span>
+                </div>
+                <div class="icard-eyebrow">CO-FOUNDER</div>
+                <h4>KULDEEP PAL</h4>
+                <p class="icard-desc">Real-estate execution, property documentation, title diligence, and digital platform development. Phone/WhatsApp: +91 8299393771.</p>
+              </article>
+              <article class="interactive-card deck-card">
+                <div class="icard-top">
+                  <div class="icard-icon-box icon-gold">PP</div>
+                  <span class="status-badge status-amber"><span class="status-dot"></span>DIRECTOR</span>
+                </div>
+                <div class="icard-eyebrow">CO-FOUNDER</div>
+                <h4>PAL PRIYA ASHOK KUMAR</h4>
+                <p class="icard-desc">Corporate governance, operational compliance, statutory alignment, and strategic execution.</p>
+              </article>
             </div>
           </div>
 
           <div data-panel="faqs" class="tab-panel">
-            <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:1rem;">Frequently Asked Questions</h3>
-            <div style="display:flex;flex-direction:column;gap:0.6rem;">
-              <div style="background:#fff;border:1px solid var(--slate-200);border-radius:0.85rem;overflow:hidden;">
-                <button type="button" class="faq-toggle" style="width:100%;text-align:left;padding:0.9rem 1.1rem;background:none;border:none;font-weight:800;cursor:pointer;">Is ₹1,000 / 1 sq. ft. a guaranteed direct property title right now?</button>
-                <div class="faq-body" style="display:block;padding:0 1.1rem 0.9rem;font-size:0.84rem;color:var(--slate-600);">No. It is Treexfy's product ambition; asset-specific legal vehicles are structured only after specialist regulatory validation.</div>
+            <h3 class="deck-subhead">Frequently Asked Questions</h3>
+            <div class="faq-stack">
+              <div class="faq-item">
+                <button type="button" class="faq-toggle">Is ₹1,000 / 1 sq. ft. a guaranteed direct property title right now?<span>+</span></button>
+                <div class="faq-body" style="display:block;">No. It is Treexfy's product ambition; asset-specific legal vehicles are structured only after specialist regulatory validation.</div>
               </div>
-              <div style="background:#fff;border:1px solid var(--slate-200);border-radius:0.85rem;overflow:hidden;">
-                <button type="button" class="faq-toggle" style="width:100%;text-align:left;padding:0.9rem 1.1rem;background:none;border:none;font-weight:800;cursor:pointer;">Are 8%–11% rental yield and 12%–18% appreciation guaranteed?</button>
-                <div class="faq-body" style="display:none;padding:0 1.1rem 0.9rem;font-size:0.84rem;color:var(--slate-600);">No. All yield and appreciation figures are illustrative management targets only; property values and occupancy can fluctuate.</div>
+              <div class="faq-item">
+                <button type="button" class="faq-toggle">Are 8%–11% rental yield and 12%–18% appreciation guaranteed?<span>+</span></button>
+                <div class="faq-body" style="display:none;">No. All yield and appreciation figures are illustrative management targets only; property values and occupancy can fluctuate.</div>
               </div>
-              <div style="background:#fff;border:1px solid var(--slate-200);border-radius:0.85rem;overflow:hidden;">
-                <button type="button" class="faq-toggle" style="width:100%;text-align:left;padding:0.9rem 1.1rem;background:none;border:none;font-weight:800;cursor:pointer;">How are funds safeguarded and how do exits work?</button>
-                <div class="faq-body" style="display:none;padding:0 1.1rem 0.9rem;font-size:0.84rem;color:var(--slate-600);">Only legally permitted banking, escrow, and custody controls are used. Exits occur only where a lawful transfer mechanism exists.</div>
+              <div class="faq-item">
+                <button type="button" class="faq-toggle">How are funds safeguarded and how do exits work?<span>+</span></button>
+                <div class="faq-body" style="display:none;">Only legally permitted banking, escrow, and custody controls are used. Exits occur only where a lawful transfer mechanism exists.</div>
               </div>
             </div>
           </div>
@@ -708,45 +954,56 @@
     </section>
   </main>
 
-  <!-- BOTTOM FOOTER WITH OFFICIAL LOGO -->
+  <!-- BOTTOM FOOTER WITH OFFICIAL LOGO & INTEGRATED SITEMAP -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div style="display:flex;align-items:center;gap:0.85rem;flex-wrap:wrap;">
-            <img src="./treexfy-footer-logo.png" alt="TREEXFY" width="116" height="66" style="display:block;object-fit:contain;" />
-            <div class="footer-logo-badge" style="display:block;color:#0f172a;font-size:0.72rem;line-height:1.25;">
+          <div class="footer-brand-row">
+            <img src="./treexfy-footer-logo.png" alt="TREEXFY" width="116" height="66" class="footer-logo-img" />
+            <div class="footer-logo-badge">
               A Flagship Initiative by
-              <strong style="display:block;color:#06281d;">PRIYA NOVATECH PVT. LTD.</strong>
+              <strong>PRIYA NOVATECH PVT. LTD.</strong>
             </div>
           </div>
-          <p style="margin-top:1rem;font-size:0.84rem;color:rgba(209,250,229,0.8);max-width:25rem;">
+          <p class="footer-tagline">
             Building structured, technology-enabled access to curated commercial real estate across India.
           </p>
-          <div style="margin-top:0.75rem;display:inline-block;padding:0.35rem 0.7rem;border-radius:0.5rem;background:rgba(6,40,29,0.85);border:1px solid #10533c;font-family:monospace;font-size:0.75rem;color:#fcd34d;">
+          <div class="footer-cin">
             CIN: U68100UP2026PTC254921
           </div>
         </div>
 
         <div>
-          <h4 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:#fbbf24;margin-bottom:0.85rem;">Navigation</h4>
-          <ul style="display:flex;flex-direction:column;gap:0.5rem;font-size:0.85rem;color:rgba(209,250,229,0.82);">
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#film-3d">3D Real-View Video</a></li>
             <li><a href="#calculator">Yield Calculator</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
-            <li><a href="#legal">Legal & Security</a></li>
+            <li><a href="#legal">Legal &amp; Security</a></li>
             <li><a href="#investor-deck">Investor Blueprint</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:#fbbf24;margin-bottom:0.85rem;">Investor & Pilot Desk</h4>
-          <div style="font-size:0.85rem;color:rgba(209,250,229,0.88);display:flex;flex-direction:column;gap:0.45rem;">
-            <strong>Kuldeep Pal — Co-Founder & Executive Director</strong>
+          <h4 class="footer-col-title">Sitemap</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Overview &amp; KPIs</a></li>
+            <li><a href="#early-access">UP Pilot Pipeline</a></li>
+            <li><a href="#early-access">Priority Waitlist</a></li>
+            <li><a href="#investor-deck">Market &amp; Financials</a></li>
+            <li><a href="./sitemap.xml" target="_blank" rel="noopener">XML Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Investor &amp; Pilot Desk</h4>
+          <div class="footer-contact">
+            <strong>Kuldeep Pal — Co-Founder &amp; Executive Director</strong>
             <span>Phone / WhatsApp: +91 8299393771</span>
             <span>Uttar Pradesh, India</span>
-            <a href="https://wa.me/918299393771" target="_blank" rel="noreferrer" class="btn-gold" style="margin-top:0.5rem;align-self:flex-start;padding:0.5rem 0.9rem;font-size:0.78rem;">
+            <a href="https://wa.me/918299393771" target="_blank" rel="noreferrer" class="btn-gold footer-wa-btn">
               WhatsApp Investor Desk
             </a>
           </div>
@@ -759,13 +1016,29 @@
 
       <div class="footer-bottom">
         <span>© 2026 PRIYA NOVATECH PRIVATE LIMITED. All rights reserved.</span>
-        <span>TREEXFY PropTech Concept • Uttar Pradesh, India</span>
+        <span class="footer-credit-inline">
+          Crafted with <span class="heart-icon" aria-hidden="true">♥</span> by <a href="https://smeexperts.in/" target="_blank" rel="noopener">SME Experts</a>
+        </span>
       </div>
-      <p class="footer-credit">
-        <a href="https://smeexperts.in/"><span aria-hidden="true">♥</span> Crafted by smeexperts.in</a>
-      </p>
     </div>
   </footer>
+
+  <!-- Interactive Card Quick-Detail Modal -->
+  <div id="card-modal" class="card-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="card-modal-backdrop" data-close-modal></div>
+    <div class="card-modal-dialog">
+      <div class="card-modal-head">
+        <span id="cm-tag" class="icard-eyebrow">DETAIL</span>
+        <button type="button" class="card-modal-close" data-close-modal aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="cm-title">Title</h3>
+      <p id="cm-desc">Description</p>
+      <div class="card-modal-actions">
+        <a href="#calculator" class="btn-emerald" data-close-modal>Open Yield Simulator →</a>
+        <a href="#early-access" class="btn-gold" data-close-modal>Join Priority Waitlist</a>
+      </div>
+    </div>
+  </div>
 
   <script src="./app.js"></script>
   <script type="module" src="./video3d.js"></script>

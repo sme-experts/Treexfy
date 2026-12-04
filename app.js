@@ -1,4 +1,4 @@
-// TREEXFY Website Interactive Logic (Calculator, Navigation, Waitlist, Pitch Tabs, FAQs)
+// TREEXFY Website Interactive Logic (Calculator, Navigation, Waitlist, Pitch Tabs, FAQs, Card Interactions)
 
 const ASSET_PRESETS = {
   'pre-leased-commercial': {
@@ -55,10 +55,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (mobileBtn && mobileDrawer) {
     mobileBtn.addEventListener('click', () => {
-      mobileDrawer.classList.toggle('open');
+      const isOpen = mobileDrawer.classList.toggle('open');
+      mobileBtn.setAttribute('aria-expanded', String(isOpen));
     });
     mobileDrawer.querySelectorAll('a').forEach((a) => {
-      a.addEventListener('click', () => mobileDrawer.classList.remove('open'));
+      a.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+      });
     });
   }
 
@@ -83,7 +87,79 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', updateScrollSpy, { passive: true });
   updateScrollSpy();
 
-  // 2. Yield Calculator
+  // 2. Scroll Reveal & Interactive Card Spotlight / Quick-View Modal
+  const revealEls = Array.from(document.querySelectorAll('.reveal-up'));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    );
+    revealEls.forEach((el) => io.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('is-visible'));
+  }
+
+  const interactiveCards = Array.from(document.querySelectorAll('.interactive-card'));
+  const modal = document.getElementById('card-modal');
+  const cmTag = document.getElementById('cm-tag');
+  const cmTitle = document.getElementById('cm-title');
+  const cmDesc = document.getElementById('cm-desc');
+
+  const openModal = (card) => {
+    if (!modal || !card.dataset.modalTitle) return;
+    if (cmTag) cmTag.textContent = card.dataset.modalTag || 'TREEXFY INSIGHT';
+    if (cmTitle) cmTitle.textContent = card.dataset.modalTitle;
+    if (cmDesc) cmDesc.textContent = card.dataset.modalDesc || '';
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  };
+
+  const closeModal = () => {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  };
+
+  if (modal) {
+    modal.querySelectorAll('[data-close-modal]').forEach((el) => {
+      el.addEventListener('click', closeModal);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        closeModal();
+      }
+    });
+  }
+
+  interactiveCards.forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    });
+
+    if (card.dataset.modalTitle) {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a, button')) return;
+        openModal(card);
+      });
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openModal(card);
+        }
+      });
+    }
+  });
+
+  // 3. Yield Calculator
   const investSlider = document.getElementById('calc-investment');
   const yearsSlider = document.getElementById('calc-years');
   const presetSelect = document.getElementById('calc-preset');
@@ -171,24 +247,20 @@ document.addEventListener('DOMContentLoaded', () => {
   if (modeBaseBtn && modeDownBtn) {
     modeBaseBtn.addEventListener('click', () => {
       stressMode = 'base';
-      modeBaseBtn.style.background = '#f59e0b';
-      modeBaseBtn.style.color = '#041f16';
-      modeDownBtn.style.background = 'transparent';
-      modeDownBtn.style.color = '#d1fae5';
+      modeBaseBtn.classList.add('active');
+      modeDownBtn.classList.remove('active');
       recalc();
     });
     modeDownBtn.addEventListener('click', () => {
       stressMode = 'downside';
-      modeDownBtn.style.background = '#10b981';
-      modeDownBtn.style.color = '#041f16';
-      modeBaseBtn.style.background = 'transparent';
-      modeBaseBtn.style.color = '#d1fae5';
+      modeDownBtn.classList.add('active');
+      modeBaseBtn.classList.remove('active');
       recalc();
     });
   }
   recalc();
 
-  // 3. Priority Waitlist Form
+  // 4. Priority Waitlist Form
   const waitlistForm = document.getElementById('waitlist-form');
   const waitlistSuccess = document.getElementById('waitlist-success');
   const roleBtns = Array.from(document.querySelectorAll('.role-toggle-btn'));
@@ -198,9 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', () => {
       if (investorRole) investorRole.value = btn.dataset.role || 'Retail Investor';
       roleBtns.forEach((b) => {
-        const active = b === btn;
-        b.style.background = active ? '#06281d' : 'transparent';
-        b.style.color = active ? '#ffffff' : '#475569';
+        b.classList.toggle('active', b === btn);
       });
     });
   });
@@ -267,7 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 4. Investor Deck Tabs
+  // 5. Investor Deck Tabs
   const tabBtns = Array.from(document.querySelectorAll('.tab-btn[data-tab]'));
   const tabPanels = Array.from(document.querySelectorAll('.tab-panel[data-panel]'));
 
@@ -279,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 5. FAQ Accordion
+  // 6. FAQ Accordion
   const faqBtns = Array.from(document.querySelectorAll('.faq-toggle'));
   faqBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
